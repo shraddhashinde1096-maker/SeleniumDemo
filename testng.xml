@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+	
+	<listeners>
+		<listener class-name="TestNGModule.Listener" />
+	</listeners>
+  <test name="DemoFortestNGone">
+    <classes>
+      <class name="TestNGModule.Testngm" />  
+      <class name= "TestNGModule.Dropdowns" />
+      </classes>
+  </test> <!-- Test -->
+ 
+</suite> <!-- Suite -->
